@@ -344,10 +344,10 @@
     "en": "This is a tooltip",
     "de": "Dies ist eine Quickinfo"
   },
-  " ℹ Наведение на элементы показывает ToolTip.": {
-    "ru": " ℹ Наведение на элементы показывает ToolTip.",
-    "en": " ℹ Hover over elements to show a ToolTip.",
-    "de": " ℹ Beim Überfahren von Elementen wird eine Quickinfo angezeigt."
+  "Наведение на элементы показывает ToolTip.": {
+    "ru": "Наведение на элементы показывает ToolTip.",
+    "en": "Hover over elements to show a ToolTip.",
+    "de": "Beim Überfahren von Elementen wird eine Quickinfo angezeigt."
   },
   "1.3.8 Меню и контекстное меню": {
     "ru": "1.3.8 Меню и контекстное меню",

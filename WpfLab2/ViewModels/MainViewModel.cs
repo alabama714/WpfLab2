@@ -14,6 +14,7 @@ namespace WpfLab2.ViewModels;
 
 public sealed class MainViewModel : ObservableObject
 {
+    // ? - переменная может не содержать никакого обьекто
     private readonly ThemeService _themeService;
     private int _nextId = 10;
     private WorkItem? _clipboardItem;
@@ -58,16 +59,16 @@ public sealed class MainViewModel : ObservableObject
 
         SourceRows = new ObservableCollection<WorkItem>
         {
-            new(1, "Кнопка подтверждения", "Button", "Готово", "Обычная кнопка интерфейса"),
-            new(2, "Выбор темы", "ComboBox", "Активно", "Раскрывающийся список тем"),
-            new(3, "Табличные данные", "DataGrid", "На проверке", "Таблица с редактируемыми строками"),
-            new(4, "Индикатор", "ProgressBar", "Готово", "Отображение прогресса")
+            new(1, "Кнопка подтверждения", "Button", "Готово"),
+            new(2, "Выбор темы", "ComboBox", "Активно"),
+            new(3, "Табличные данные", "DataGrid", "На проверке"),
+            new(4, "Индикатор", "ProgressBar", "Готово")
         };
 
         DestinationRows = new ObservableCollection<WorkItem>
         {
-            new(5, "Демонстрация дерева", "TreeView", "Готово", "Иерархический список"),
-            new(6, "Контейнер", "Grid", "Черновик", "Размещение по строкам и столбцам")
+            new(5, "Демонстрация дерева", "TreeView", "Готово"),
+            new(6, "Контейнер", "Grid", "Черновик")
         };
 
         _nextId = SourceRows.Concat(DestinationRows).Max(item => item.Id) + 1;
@@ -81,10 +82,8 @@ public sealed class MainViewModel : ObservableObject
         CopyDestinationCommand = new RelayCommand(_ => CopyDestination(), _ => SelectedDestinationRow is not null);
         PasteToSourceCommand = new RelayCommand(_ => PasteToSource(), _ => _clipboardItem is not null);
 
-        ChangeOneWaySourceCommand = new RelayCommand(_ =>
-            OneWayText = string.Format(Loc.Tr("Demo.SourceChanged"), DateTime.Now.ToString("T")));
-        ChangeOneTimeValueCommand = new RelayCommand(_ =>
-            OneTimeValue = string.Format(Loc.Tr("Demo.OneTimeChanged"), DateTime.Now.ToString("T")));
+        ChangeOneWaySourceCommand = new RelayCommand(_ => OneWayText = string.Format(Loc.Tr("Demo.SourceChanged"), DateTime.Now.ToString("T")));
+        ChangeOneTimeValueCommand = new RelayCommand(_ => OneTimeValue = string.Format(Loc.Tr("Demo.OneTimeChanged"), DateTime.Now.ToString("T")));
         CommitExplicitBindingCommand = new RelayCommand(CommitExplicitBinding, _ => true);
         ResetBindingDemoCommand = new RelayCommand(_ => ResetBindingDemo());
         ExitCommand = new RelayCommand(_ => Application.Current.Shutdown());
@@ -125,7 +124,7 @@ public sealed class MainViewModel : ObservableObject
                 StatusMessage = Loc.Tr("Status.Theme").Replace("{0}", value);
             }
         }
-    }
+    }   
 
     public string SelectedLanguage
     {
@@ -252,7 +251,7 @@ public sealed class MainViewModel : ObservableObject
 
     private void AddSourceRow()
     {
-        var item = new WorkItem(_nextId++, Loc.Tr("Table.NewItem"), Loc.Tr("Table.Unspecified"), Loc.Tr("Table.Draft"), Loc.Tr("Table.AddedByUser"));
+        var item = new WorkItem(_nextId++, Loc.Tr("Table.NewItem"), Loc.Tr("Table.Unspecified"), Loc.Tr("Table.Draft"));
         SourceRows.Add(item);
         SelectedSourceRow = item;
         StatusMessage = Loc.Tr("Status.SourceAdded");
@@ -268,7 +267,7 @@ public sealed class MainViewModel : ObservableObject
 
     private void AddDestinationRow()
     {
-        var item = new WorkItem(_nextId++, Loc.Tr("Table.NewItem"), Loc.Tr("Table.Unspecified"), Loc.Tr("Table.Draft"), Loc.Tr("Table.AddedByUser"));
+        var item = new WorkItem(_nextId++, Loc.Tr("Table.NewItem"), Loc.Tr("Table.Unspecified"), Loc.Tr("Table.Draft"));
         DestinationRows.Add(item);
         SelectedDestinationRow = item;
         StatusMessage = Loc.Tr("Status.DestinationAdded");

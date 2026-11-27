@@ -5,14 +5,14 @@ namespace WpfLab2.ViewModels;
 
 public sealed class RelayCommand : ICommand
 {
-    private readonly Action<object?> _execute;
-    private readonly Predicate<object?>? _canExecute;
+    private readonly Action<object?> _execute;//действие при выполнении команды 
+    private readonly Predicate<object?>? _canExecute;//условие можно ли выполнить проверку; bool
 
     public RelayCommand(Action<object?> execute, Predicate<object?>? canExecute = null)
     {
         _execute = execute ?? throw new ArgumentNullException(nameof(execute));
         _canExecute = canExecute;
-    }
+    }   
 
     public event EventHandler? CanExecuteChanged;
 
