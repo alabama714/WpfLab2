@@ -5,6 +5,7 @@ using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Data;
 using System.Windows.Input;
+using CodingSeb.Localization;
 using WpfLab2.Models;
 using WpfLab2.Infrastructure;
 using WpfLab2.Services;
@@ -22,25 +23,29 @@ public sealed class MainViewModel : ObservableObject
     private double _fontSize = 14;
     private WorkItem? _selectedSourceRow;
     private WorkItem? _selectedDestinationRow;
-    private string _statusMessage = "Готово. Данные можно редактировать в таблицах.";
-    private string _clipboardStatus = "Буфер обмена пуст.";
+    private string _statusMessage = string.Empty;
+    private string _clipboardStatus = string.Empty;
 
-    private string _oneWayText = "Исходная строка для режима OneWay";
-    private string _twoWayText = "Измените этот текст — значение обновится в модели";
+    private string _oneWayText = string.Empty;
+    private string _twoWayText = string.Empty;
     private string _oneWayToSourceInput = "";
-    private string _oneTimeValue = "Исходное значение OneTime";
-    private string _propertyChangedText = "Изменяйте текст — источник обновляется сразу";
-    private string _lostFocusText = "Источник обновится после ухода фокуса";
-    private string _defaultTriggerText = "Для TextBox значение по умолчанию обновляется при потере фокуса";
-    private string _explicitText = "Нажмите в поле и измените меня, затем подтвердите";
+    private string _oneTimeValue = string.Empty;
+    private string _propertyChangedText = string.Empty;
+    private string _lostFocusText = string.Empty;
+    private string _defaultTriggerText = string.Empty;
+    private string _explicitText = string.Empty;
 
     public MainViewModel(ThemeService themeService)
     {
         _themeService = themeService;
+        _selectedTheme = Loc.Tr("Theme.Light");
+        _statusMessage = Loc.Tr("Status.Ready");
+        _clipboardStatus = Loc.Tr("Status.ClipboardEmpty");
+        RefreshLocalizedDemoText();
 
         AvailableThemes = new ObservableCollection<string>
         {
-            "Светлая", "Тёмная", "Высокий контраст"
+            Loc.Tr("Theme.Light"), Loc.Tr("Theme.Dark"), Loc.Tr("Theme.HighContrast")
         };
         AvailableLanguages = new ObservableCollection<string>
         {
@@ -77,14 +82,14 @@ public sealed class MainViewModel : ObservableObject
         PasteToSourceCommand = new RelayCommand(_ => PasteToSource(), _ => _clipboardItem is not null);
 
         ChangeOneWaySourceCommand = new RelayCommand(_ =>
-            OneWayText = $"Значение источника изменено: {DateTime.Now:T}");
+            OneWayText = string.Format(Loc.Tr("Demo.SourceChanged"), DateTime.Now.ToString("T")));
         ChangeOneTimeValueCommand = new RelayCommand(_ =>
-            OneTimeValue = $"Новое значение источника: {DateTime.Now:T}");
+            OneTimeValue = string.Format(Loc.Tr("Demo.OneTimeChanged"), DateTime.Now.ToString("T")));
         CommitExplicitBindingCommand = new RelayCommand(CommitExplicitBinding, _ => true);
         ResetBindingDemoCommand = new RelayCommand(_ => ResetBindingDemo());
         ExitCommand = new RelayCommand(_ => Application.Current.Shutdown());
-        SetLightThemeCommand = new RelayCommand(_ => SelectedTheme = "Светлая");
-        SetDarkThemeCommand = new RelayCommand(_ => SelectedTheme = "Тёмная");
+        SetLightThemeCommand = new RelayCommand(_ => SelectedTheme = Loc.Tr("Theme.Light"));
+        SetDarkThemeCommand = new RelayCommand(_ => SelectedTheme = Loc.Tr("Theme.Dark"));
     }
 
     public ObservableCollection<string> AvailableThemes { get; }
@@ -117,7 +122,7 @@ public sealed class MainViewModel : ObservableObject
             if (SetProperty(ref _selectedTheme, value))
             {
                 _themeService.ApplyTheme(value);
-                StatusMessage = $"Выбрана тема: {value}";
+                StatusMessage = Loc.Tr("Status.Theme").Replace("{0}", value);
             }
         }
     }
@@ -125,7 +130,28 @@ public sealed class MainViewModel : ObservableObject
     public string SelectedLanguage
     {
         get => _selectedLanguage;
-        set => SetProperty(ref _selectedLanguage, value);
+        set
+        {
+            if (!SetProperty(ref _selectedLanguage, value)) return;
+            Loc.Instance.CurrentLanguage = value switch
+            {
+                "English" => "en",
+                "Deutsch" => "de",
+                _ => "ru"
+            };
+            var themeIndex = _selectedTheme is "Тёмная" or "Dark" or "Dunkel" ? 1
+                : _selectedTheme is "Высокий контраст" or "High contrast" or "Hoher Kontrast" ? 2 : 0;
+            AvailableThemes.Clear();
+            AvailableThemes.Add(Loc.Tr("Theme.Light"));
+            AvailableThemes.Add(Loc.Tr("Theme.Dark"));
+            AvailableThemes.Add(Loc.Tr("Theme.HighContrast"));
+            _selectedTheme = AvailableThemes[themeIndex];
+            OnPropertyChanged(nameof(SelectedTheme));
+            _themeService.ApplyTheme(_selectedTheme);
+            RefreshLocalizedDemoText();
+            StatusMessage = Loc.Tr("Status.Ready");
+            ClipboardStatus = Loc.Tr("Status.ClipboardEmpty");
+        }
     }
 
     public string SelectedFontFamily
@@ -226,10 +252,10 @@ public sealed class MainViewModel : ObservableObject
 
     private void AddSourceRow()
     {
-        var item = new WorkItem(_nextId++, "Новая запись", "Не указано", "Черновик", "Добавлено пользователем");
+        var item = new WorkItem(_nextId++, Loc.Tr("Table.NewItem"), Loc.Tr("Table.Unspecified"), Loc.Tr("Table.Draft"), Loc.Tr("Table.AddedByUser"));
         SourceRows.Add(item);
         SelectedSourceRow = item;
-        StatusMessage = "Добавлена строка в таблицу 1.";
+        StatusMessage = Loc.Tr("Status.SourceAdded");
     }
 
     private void DeleteSourceRow()
@@ -237,15 +263,15 @@ public sealed class MainViewModel : ObservableObject
         if (SelectedSourceRow is null) return;
         SourceRows.Remove(SelectedSourceRow);
         SelectedSourceRow = null;
-        StatusMessage = "Выбранная строка удалена из таблицы 1.";
+        StatusMessage = Loc.Tr("Status.SourceDeleted");
     }
 
     private void AddDestinationRow()
     {
-        var item = new WorkItem(_nextId++, "Новая запись", "Не указано", "Черновик", "Добавлено пользователем");
+        var item = new WorkItem(_nextId++, Loc.Tr("Table.NewItem"), Loc.Tr("Table.Unspecified"), Loc.Tr("Table.Draft"), Loc.Tr("Table.AddedByUser"));
         DestinationRows.Add(item);
         SelectedDestinationRow = item;
-        StatusMessage = "Добавлена строка в таблицу 2.";
+        StatusMessage = Loc.Tr("Status.DestinationAdded");
     }
 
     private void DeleteDestinationRow()
@@ -253,14 +279,14 @@ public sealed class MainViewModel : ObservableObject
         if (SelectedDestinationRow is null) return;
         DestinationRows.Remove(SelectedDestinationRow);
         SelectedDestinationRow = null;
-        StatusMessage = "Выбранная строка удалена из таблицы 2.";
+        StatusMessage = Loc.Tr("Status.DestinationDeleted");
     }
 
     private void CopySource()
     {
         if (SelectedSourceRow is null) return;
         _clipboardItem = SelectedSourceRow.CopyWithId(SelectedSourceRow.Id);
-        ClipboardStatus = $"Скопировано из таблицы 1: «{_clipboardItem.Name}».";
+        ClipboardStatus = Loc.Tr("Status.CopySource").Replace("{0}", _clipboardItem.Name);
         StatusMessage = ClipboardStatus;
         RaiseCommandCanExecuteChanged();
     }
@@ -271,14 +297,14 @@ public sealed class MainViewModel : ObservableObject
         var copy = _clipboardItem.CopyWithId(_nextId++);
         DestinationRows.Add(copy);
         SelectedDestinationRow = copy;
-        StatusMessage = $"Запись «{copy.Name}» вставлена в таблицу 2.";
+        StatusMessage = Loc.Tr("Status.PasteDestination").Replace("{0}", copy.Name);
     }
 
     private void CopyDestination()
     {
         if (SelectedDestinationRow is null) return;
         _clipboardItem = SelectedDestinationRow.CopyWithId(SelectedDestinationRow.Id);
-        ClipboardStatus = $"Скопировано из таблицы 2: «{_clipboardItem.Name}».";
+        ClipboardStatus = Loc.Tr("Status.CopyDestination").Replace("{0}", _clipboardItem.Name);
         StatusMessage = ClipboardStatus;
         RaiseCommandCanExecuteChanged();
     }
@@ -289,7 +315,7 @@ public sealed class MainViewModel : ObservableObject
         var copy = _clipboardItem.CopyWithId(_nextId++);
         SourceRows.Add(copy);
         SelectedSourceRow = copy;
-        StatusMessage = $"Запись «{copy.Name}» вставлена в таблицу 1.";
+        StatusMessage = Loc.Tr("Status.PasteSource").Replace("{0}", copy.Name);
     }
 
     private void CommitExplicitBinding(object? parameter)
@@ -297,19 +323,25 @@ public sealed class MainViewModel : ObservableObject
         if (parameter is not TextBox textBox) return;
 
         BindingOperations.GetBindingExpression(textBox, TextBox.TextProperty)?.UpdateSource();
-        StatusMessage = "Источник обновлён вручную: UpdateSource() для режима Explicit.";
+        StatusMessage = Loc.Tr("Status.ManualUpdate");
     }
 
     private void ResetBindingDemo()
     {
-        OneWayText = "Исходная строка для режима OneWay";
-        TwoWayText = "Измените этот текст — значение обновится в модели";
+        RefreshLocalizedDemoText();
+        StatusMessage = Loc.Tr("Status.Reset");
+    }
+
+    private void RefreshLocalizedDemoText()
+    {
+        OneWayText = Loc.Tr("Demo.OneWay");
+        TwoWayText = Loc.Tr("Demo.TwoWay");
         OneWayToSourceInput = string.Empty;
-        PropertyChangedText = "Изменяйте текст — источник обновляется сразу";
-        LostFocusText = "Источник обновится после ухода фокуса";
-        DefaultTriggerText = "Для TextBox значение по умолчанию обновляется при потере фокуса";
-        ExplicitText = "Нажмите в поле и измените меня, затем подтвердите";
-        StatusMessage = "Примеры привязки сброшены. OneTime обновляется только при создании привязки.";
+        OneTimeValue = Loc.Tr("Demo.OneTime");
+        PropertyChangedText = Loc.Tr("Demo.PropertyChanged");
+        LostFocusText = Loc.Tr("Demo.LostFocus");
+        DefaultTriggerText = Loc.Tr("Demo.Default");
+        ExplicitText = Loc.Tr("Demo.Explicit");
     }
 
     private void RaiseCommandCanExecuteChanged()

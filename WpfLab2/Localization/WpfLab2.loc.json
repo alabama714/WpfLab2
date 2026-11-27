@@ -1,0 +1,967 @@
+{
+  "LanguageName": {
+    "ru": "Русский",
+    "en": "English",
+    "de": "Deutsch"
+  },
+  "1.1 Основное": {
+    "ru": "1.1 Основное",
+    "en": "1.1 General",
+    "de": "1.1 Allgemein"
+  },
+  "1.3 Элементы управления": {
+    "ru": "1.3 Элементы управления",
+    "en": "1.3 Controls",
+    "de": "1.3 Steuerelemente"
+  },
+  "1.4 Контейнеры": {
+    "ru": "1.4 Контейнеры",
+    "en": "1.4 Layout containers",
+    "de": "1.4 Layoutcontainer"
+  },
+  "Работа с таблицами": {
+    "ru": "Работа с таблицами",
+    "en": "Working with tables",
+    "de": "Arbeiten mit Tabellen"
+  },
+  "Привязки и режимы обновления": {
+    "ru": "Привязки и режимы обновления",
+    "en": "Bindings and update modes",
+    "de": "Bindungen und Aktualisierungsmodi"
+  },
+  "Тема приложения:": {
+    "ru": "Тема приложения:",
+    "en": "Application theme:",
+    "de": "Anwendungsthema:"
+  },
+  "Язык приложения:": {
+    "ru": "Язык приложения:",
+    "en": "Application language:",
+    "de": "Anwendungssprache:"
+  },
+  "Шрифт:": {
+    "ru": "Шрифт:",
+    "en": "Font:",
+    "de": "Schriftart:"
+  },
+  "1.1.1.1 Тема приложения:": {
+    "ru": "1.1.1.1 Тема приложения:",
+    "en": "1.1.1.1 Application theme:",
+    "de": "1.1.1.1 Anwendungsthema:"
+  },
+  "1.1.1.2 Язык приложения:": {
+    "ru": "1.1.1.2 Язык приложения:",
+    "en": "1.1.1.2 Application language:",
+    "de": "1.1.1.2 Anwendungssprache:"
+  },
+  "1.1.2.1 Шрифт:": {
+    "ru": "1.1.2.1 Шрифт:",
+    "en": "1.1.2.1 Font:",
+    "de": "1.1.2.1 Schriftart:"
+  },
+  "Основные настройки приложения": {
+    "ru": "Основные настройки приложения",
+    "en": "Application settings",
+    "de": "Anwendungseinstellungen"
+  },
+  "1.1.1 Структурированные настройки персонализации": {
+    "ru": "1.1.1 Структурированные настройки персонализации",
+    "en": "1.1.1 Personalization settings",
+    "de": "1.1.1 Personalisierungseinstellungen"
+  },
+  "1.1.2.2 Размер шрифта:": {
+    "ru": "1.1.2.2 Размер шрифта:",
+    "en": "1.1.2.2 Font size:",
+    "de": "1.1.2.2 Schriftgröße:"
+  },
+  "Текущая тема:": {
+    "ru": "Текущая тема:",
+    "en": "Current theme:",
+    "de": "Aktuelles Design:"
+  },
+  "Основной цвет": {
+    "ru": "Основной цвет",
+    "en": "Main color",
+    "de": "Hauptfarbe"
+  },
+  "Акцентный цвет": {
+    "ru": "Акцентный цвет",
+    "en": "Accent color",
+    "de": "Akzentfarbe"
+  },
+  "Цвета состояний": {
+    "ru": "Цвета состояний",
+    "en": "Status colors",
+    "de": "Statusfarben"
+  },
+  "Успех": {
+    "ru": "Успех",
+    "en": "Success",
+    "de": "Erfolg"
+  },
+  "Ошибка": {
+    "ru": "Ошибка",
+    "en": "Error",
+    "de": "Fehler"
+  },
+  "Информация": {
+    "ru": "Информация",
+    "en": "Information",
+    "de": "Information"
+  },
+  "Обычные кнопки": {
+    "ru": "Обычные кнопки",
+    "en": "Standard buttons",
+    "de": "Standardschaltflächen"
+  },
+  "Обычная": {
+    "ru": "Обычная",
+    "en": "Standard",
+    "de": "Standard"
+  },
+  "Отключена": {
+    "ru": "Отключена",
+    "en": "Disabled",
+    "de": "Deaktiviert"
+  },
+  "Кнопки-пиктограммы": {
+    "ru": "Кнопки-пиктограммы",
+    "en": "Icon buttons",
+    "de": "Symbolschaltflächen"
+  },
+  "Подтвердить": {
+    "ru": "Подтвердить",
+    "en": "Confirm",
+    "de": "Bestätigen"
+  },
+  "Редактировать": {
+    "ru": "Редактировать",
+    "en": "Edit",
+    "de": "Bearbeiten"
+  },
+  "Обновить": {
+    "ru": "Обновить",
+    "en": "Refresh",
+    "de": "Aktualisieren"
+  },
+  "Закрыть": {
+    "ru": "Закрыть",
+    "en": "Close",
+    "de": "Schließen"
+  },
+  "Переключатели": {
+    "ru": "Переключатели",
+    "en": "Toggle controls",
+    "de": "Umschalter"
+  },
+  "Включено": {
+    "ru": "Включено",
+    "en": "Enabled",
+    "de": "Aktiviert"
+  },
+  "Отключено": {
+    "ru": "Отключено",
+    "en": "Disabled",
+    "de": "Deaktiviert"
+  },
+  "Вариант A": {
+    "ru": "Вариант A",
+    "en": "Option A",
+    "de": "Option A"
+  },
+  "Вариант B": {
+    "ru": "Вариант B",
+    "en": "Option B",
+    "de": "Option B"
+  },
+  "ListBox": {
+    "ru": "ListBox",
+    "en": "ListBox",
+    "de": "ListBox"
+  },
+  "ComboBox": {
+    "ru": "ComboBox",
+    "en": "ComboBox",
+    "de": "ComboBox"
+  },
+  "TextBox": {
+    "ru": "TextBox",
+    "en": "TextBox",
+    "de": "TextBox"
+  },
+  "Редактируемый текст": {
+    "ru": "Редактируемый текст",
+    "en": "Editable text",
+    "de": "Bearbeitbarer Text"
+  },
+  "PasswordBox": {
+    "ru": "PasswordBox",
+    "en": "PasswordBox",
+    "de": "PasswordBox"
+  },
+  "TextBox (Multiline)": {
+    "ru": "TextBox (Multiline)",
+    "en": "TextBox (Multiline)",
+    "de": "TextBox (mehrzeilig)"
+  },
+  "Многострочный текст...": {
+    "ru": "Многострочный текст...",
+    "en": "Multiline text...",
+    "de": "Mehrzeiliger Text..."
+  },
+  "RichTextBox": {
+    "ru": "RichTextBox",
+    "en": "RichTextBox",
+    "de": "RichTextBox"
+  },
+  "1.2 Цветовая палитра из библиотеки ресурсов": {
+    "ru": "1.2 Цветовая палитра из библиотеки ресурсов",
+    "en": "1.2 Color palette from the resource library",
+    "de": "1.2 Farbpalette aus der Ressourcenbibliothek"
+  },
+  "1.2.3 Таблица оттенков (цвет / код / наименование)": {
+    "ru": "1.2.3 Таблица оттенков (цвет / код / наименование)",
+    "en": "1.2.3 Color reference (color / code / name)",
+    "de": "1.2.3 Farbpalette (Farbe / Code / Name)"
+  },
+  "Демонстрация элементов управления и их состояний": {
+    "ru": "Демонстрация элементов управления и их состояний",
+    "en": "Control examples and their states",
+    "de": "Beispiele für Steuerelemente und ihre Zustände"
+  },
+  "1.3.1 Кнопки: обычные, пиктограммы, переключатели": {
+    "ru": "1.3.1 Кнопки: обычные, пиктограммы, переключатели",
+    "en": "1.3.1 Buttons: standard, icons, and toggles",
+    "de": "1.3.1 Schaltflächen: Standard, Symbole und Umschalter"
+  },
+  "1.3.2 ListBox, ComboBox, TextBox, PasswordBox, RichTextBox": {
+    "ru": "1.3.2 ListBox, ComboBox, TextBox, PasswordBox, RichTextBox",
+    "en": "1.3.2 ListBox, ComboBox, TextBox, PasswordBox, RichTextBox",
+    "de": "1.3.2 ListBox, ComboBox, TextBox, PasswordBox, RichTextBox"
+  },
+  "1.3.3 TextBlock, Label — заголовки 1–3, обычный текст и подпись": {
+    "ru": "1.3.3 TextBlock, Label — заголовки 1–3, обычный текст и подпись",
+    "en": "1.3.3 TextBlock, Label — headings, body text, and captions",
+    "de": "1.3.3 TextBlock, Label — Überschriften, Fließtext und Beschriftungen"
+  },
+  "Заголовок 1": {
+    "ru": "Заголовок 1",
+    "en": "Heading 1",
+    "de": "Überschrift 1"
+  },
+  "Заголовок 2": {
+    "ru": "Заголовок 2",
+    "en": "Heading 2",
+    "de": "Überschrift 2"
+  },
+  "Заголовок 3": {
+    "ru": "Заголовок 3",
+    "en": "Heading 3",
+    "de": "Überschrift 3"
+  },
+  "Обычный текст TextBlock — описание элемента интерфейса.": {
+    "ru": "Обычный текст TextBlock — описание элемента интерфейса.",
+    "en": "Regular TextBlock text — a description of a UI element.",
+    "de": "Normaler TextBlock-Text — Beschreibung eines UI-Elements."
+  },
+  "Подпись Label — дополнительное пояснение.": {
+    "ru": "Подпись Label — дополнительное пояснение.",
+    "en": "Label caption — additional explanation.",
+    "de": "Label-Beschriftung — zusätzliche Erläuterung."
+  },
+  "1.3.4 TreeView": {
+    "ru": "1.3.4 TreeView",
+    "en": "1.3.4 TreeView",
+    "de": "1.3.4 TreeView"
+  },
+  "Приложение": {
+    "ru": "Приложение",
+    "en": "Application",
+    "de": "Anwendung"
+  },
+  "Настройки": {
+    "ru": "Настройки",
+    "en": "Settings",
+    "de": "Einstellungen"
+  },
+  "Тема": {
+    "ru": "Тема",
+    "en": "Theme",
+    "de": "Design"
+  },
+  "Язык": {
+    "ru": "Язык",
+    "en": "Language",
+    "de": "Sprache"
+  },
+  "Шрифт": {
+    "ru": "Шрифт",
+    "en": "Font",
+    "de": "Schriftart"
+  },
+  "Данные": {
+    "ru": "Данные",
+    "en": "Data",
+    "de": "Daten"
+  },
+  "1.3.5 DataGrid — пример привязки к данным": {
+    "ru": "1.3.5 DataGrid — пример привязки к данным",
+    "en": "1.3.5 DataGrid — data binding example",
+    "de": "1.3.5 DataGrid — Beispiel für Datenbindung"
+  },
+  "Название": {
+    "ru": "Название",
+    "en": "Name",
+    "de": "Name"
+  },
+  "Тип": {
+    "ru": "Тип",
+    "en": "Type",
+    "de": "Typ"
+  },
+  "Состояние": {
+    "ru": "Состояние",
+    "en": "State",
+    "de": "Status"
+  },
+  "1.3.6 ProgressBar": {
+    "ru": "1.3.6 ProgressBar",
+    "en": "1.3.6 ProgressBar",
+    "de": "1.3.6 ProgressBar"
+  },
+  "1.3.7 Всплывающие подсказки": {
+    "ru": "1.3.7 Всплывающие подсказки",
+    "en": "1.3.7 Tooltips",
+    "de": "1.3.7 Quickinfos"
+  },
+  "Наведи на меня": {
+    "ru": "Наведи на меня",
+    "en": "Hover over me",
+    "de": "Mauszeiger hierher"
+  },
+  "Это всплывающая подсказка": {
+    "ru": "Это всплывающая подсказка",
+    "en": "This is a tooltip",
+    "de": "Dies ist eine Quickinfo"
+  },
+  " ℹ Наведение на элементы показывает ToolTip.": {
+    "ru": " ℹ Наведение на элементы показывает ToolTip.",
+    "en": " ℹ Hover over elements to show a ToolTip.",
+    "de": " ℹ Beim Überfahren von Elementen wird eine Quickinfo angezeigt."
+  },
+  "1.3.8 Меню и контекстное меню": {
+    "ru": "1.3.8 Меню и контекстное меню",
+    "en": "1.3.8 Menus and context menu",
+    "de": "1.3.8 Menüs und Kontextmenü"
+  },
+  "Верхнее Menu находится в шапке окна. Ниже — локальное контекстное меню.": {
+    "ru": "Верхнее Menu находится в шапке окна. Ниже — локальное контекстное меню.",
+    "en": "The top menu is in the window header. A local context menu is shown below.",
+    "de": "Das obere Menü befindet sich im Fensterkopf. Darunter sehen Sie ein lokales Kontextmenü."
+  },
+  "Копировать": {
+    "ru": "Копировать",
+    "en": "Copy",
+    "de": "Kopieren"
+  },
+  "Вставить": {
+    "ru": "Вставить",
+    "en": "Paste",
+    "de": "Einfügen"
+  },
+  "Удалить": {
+    "ru": "Удалить",
+    "en": "Delete",
+    "de": "Löschen"
+  },
+  "Клик правой кнопкой мыши по этому блоку.": {
+    "ru": "Клик правой кнопкой мыши по этому блоку.",
+    "en": "Right-click this block.",
+    "de": "Klicken Sie mit der rechten Maustaste auf diesen Bereich."
+  },
+  "Сравнение способов компоновки на примере цветных прямоугольников.": {
+    "ru": "Сравнение способов компоновки на примере цветных прямоугольников.",
+    "en": "Compare layout methods using colored rectangles.",
+    "de": "Vergleich verschiedener Layoutmethoden anhand farbiger Rechtecke."
+  },
+  "Grid — табличное размещение": {
+    "ru": "Grid — табличное размещение",
+    "en": "Grid — row and column layout",
+    "de": "Grid — Zeilen- und Spaltenlayout"
+  },
+  "StackPanel — последовательное размещение": {
+    "ru": "StackPanel — последовательное размещение",
+    "en": "StackPanel — sequential layout",
+    "de": "StackPanel — lineare Anordnung"
+  },
+  "WrapPanel — перенос элементов": {
+    "ru": "WrapPanel — перенос элементов",
+    "en": "WrapPanel — wrapping layout",
+    "de": "WrapPanel — Umbruchlayout"
+  },
+  "DockPanel — привязка к сторонам": {
+    "ru": "DockPanel — привязка к сторонам",
+    "en": "DockPanel — edge-aligned layout",
+    "de": "DockPanel — Ausrichtung an Kanten"
+  },
+  "Оставшееся пространство": {
+    "ru": "Оставшееся пространство",
+    "en": "Remaining space",
+    "de": "Verbleibender Platz"
+  },
+  "Canvas — абсолютное позиционирование": {
+    "ru": "Canvas — абсолютное позиционирование",
+    "en": "Canvas — absolute positioning",
+    "de": "Canvas — absolute Positionierung"
+  },
+  "Редактирование данных и перенос строк между таблицами": {
+    "ru": "Редактирование данных и перенос строк между таблицами",
+    "en": "Edit data and move rows between tables",
+    "de": "Daten bearbeiten und Zeilen zwischen Tabellen übertragen"
+  },
+  "Изменяйте ячейки прямо в таблицах. Добавление, удаление, копирование и вставка выполняются командами MVVM.": {
+    "ru": "Изменяйте ячейки прямо в таблицах. Добавление, удаление, копирование и вставка выполняются командами MVVM.",
+    "en": "Edit cells directly in the tables. Use MVVM commands to add, delete, copy, and paste rows.",
+    "de": "Bearbeiten Sie Zellen direkt in den Tabellen. Mit MVVM-Befehlen können Sie Zeilen hinzufügen, löschen, kopieren und einfügen."
+  },
+  "Таблица 1 — исходные данные": {
+    "ru": "Таблица 1 — исходные данные",
+    "en": "Table 1 — source data",
+    "de": "Tabelle 1 — Quelldaten"
+  },
+  "Добавить строку": {
+    "ru": "Добавить строку",
+    "en": "Add row",
+    "de": "Zeile hinzufügen"
+  },
+  "Удалить выбранную": {
+    "ru": "Удалить выбранную",
+    "en": "Delete selected",
+    "de": "Auswahl löschen"
+  },
+  "Копировать →": {
+    "ru": "Копировать →",
+    "en": "Copy →",
+    "de": "Kopieren →"
+  },
+  "Таблица 2 — целевые данные": {
+    "ru": "Таблица 2 — целевые данные",
+    "en": "Table 2 — destination data",
+    "de": "Tabelle 2 — Zieldaten"
+  },
+  "Вставить из буфера": {
+    "ru": "Вставить из буфера",
+    "en": "Paste from clipboard",
+    "de": "Aus Zwischenablage einfügen"
+  },
+  "Копировать ←": {
+    "ru": "Копировать ←",
+    "en": "Copy ←",
+    "de": "Kopieren ←"
+  },
+  "Вставить в таблицу 1": {
+    "ru": "Вставить в таблицу 1",
+    "en": "Paste into table 1",
+    "de": "In Tabelle 1 einfügen"
+  },
+  "Панель инструментов и буфер копирования": {
+    "ru": "Панель инструментов и буфер копирования",
+    "en": "Toolbar and clipboard",
+    "de": "Symbolleiste und Zwischenablage"
+  },
+  "Демонстрация типов привязки данных WPF": {
+    "ru": "Демонстрация типов привязки данных WPF",
+    "en": "WPF data binding examples",
+    "de": "WPF-Datenbindungsbeispiele"
+  },
+  "Режимы привязки (Binding Mode)": {
+    "ru": "Режимы привязки (Binding Mode)",
+    "en": "Binding modes (Binding Mode)",
+    "de": "Bindungsmodi (Binding Mode)"
+  },
+  "Изменить источник OneWay": {
+    "ru": "Изменить источник OneWay",
+    "en": "Change OneWay source",
+    "de": "OneWay-Quelle ändern"
+  },
+  "Значение во ViewModel:": {
+    "ru": "Значение во ViewModel:",
+    "en": "ViewModel value:",
+    "de": "ViewModel-Wert:"
+  },
+  "Получено в источнике:": {
+    "ru": "Получено в источнике:",
+    "en": "Received by the source:",
+    "de": "Von der Quelle empfangen:"
+  },
+  "Текущее значение источника:": {
+    "ru": "Текущее значение источника:",
+    "en": "Current source value:",
+    "de": "Aktueller Quellenwert:"
+  },
+  "Изменить свойство источника": {
+    "ru": "Изменить свойство источника",
+    "en": "Change source property",
+    "de": "Quelleigenschaft ändern"
+  },
+  "Обновление сразу при вводе": {
+    "ru": "Обновление сразу при вводе",
+    "en": "Updates as you type",
+    "de": "Aktualisierung während der Eingabe"
+  },
+  "Обновление при потере фокуса": {
+    "ru": "Обновление при потере фокуса",
+    "en": "Update when focus is lost",
+    "de": "Aktualisierung beim Fokusverlust"
+  },
+  "Стандартное поведение TextBox": {
+    "ru": "Стандартное поведение TextBox",
+    "en": "TextBox default behavior",
+    "de": "Standardverhalten von TextBox"
+  },
+  "Обновление после подтверждения": {
+    "ru": "Обновление после подтверждения",
+    "en": "Update after confirmation",
+    "de": "Nach Bestätigung aktualisieren"
+  },
+  "Подтвердить ввод": {
+    "ru": "Подтвердить ввод",
+    "en": "Confirm input",
+    "de": "Eingabe bestätigen"
+  },
+  "Сбросить примеры": {
+    "ru": "Сбросить примеры",
+    "en": "Reset examples",
+    "de": "Beispiele zurücksetzen"
+  },
+  "More001": {
+    "ru": "_Вид",
+    "en": "_View",
+    "de": "_Ansicht"
+  },
+  "More002": {
+    "ru": "_Таблицы",
+    "en": "_Tables",
+    "de": "_Tabellen"
+  },
+  "More003": {
+    "ru": "_Файл",
+    "en": "_File",
+    "de": "_Datei"
+  },
+  "More004": {
+    "ru": "Выход",
+    "en": "Exit",
+    "de": "Beenden"
+  },
+  "More005": {
+    "ru": "Выбран шрифт: ",
+    "en": "Selected font: ",
+    "de": "Ausgewählte Schriftart: "
+  },
+  "More006": {
+    "ru": "Выбран язык: ",
+    "en": "Selected language: ",
+    "de": "Ausgewählte Sprache: "
+  },
+  "More007": {
+    "ru": "Для Explicit сначала измените текст в поле, затем нажмите кнопку подтверждения.",
+    "en": "For Explicit, edit the field first, then click Confirm.",
+    "de": "Bei Explicit ändern Sie zuerst den Feldtext und klicken anschließend auf Bestätigen."
+  },
+  "More008": {
+    "ru": "Добавить запись в таблицу 1",
+    "en": "Add item to table 1",
+    "de": "Eintrag zu Tabelle 1 hinzufügen"
+  },
+  "More009": {
+    "ru": "Добавить строку в таблицу 1",
+    "en": "Add row to table 1",
+    "de": "Zeile zu Tabelle 1 hinzufügen"
+  },
+  "More010": {
+    "ru": "Добавить строку в таблицу 2",
+    "en": "Add row to table 2",
+    "de": "Zeile zu Tabelle 2 hinzufügen"
+  },
+  "More011": {
+    "ru": "Значение источника:",
+    "en": "Source value:",
+    "de": "Quellenwert:"
+  },
+  "More012": {
+    "ru": "Изменение поля сразу передаётся в источник, а изменение источника отображается в поле.",
+    "en": "Changes in the field are sent to the source immediately, and source changes appear in the field.",
+    "de": "Änderungen im Feld werden sofort an die Quelle gesendet; Änderungen der Quelle erscheinen im Feld."
+  },
+  "More013": {
+    "ru": "Изменение свойства ViewModel автоматически отображается в TextBlock. Обратное изменение из TextBlock невозможно.",
+    "en": "Changes to the ViewModel property automatically appear in the TextBlock. The TextBlock cannot change the source.",
+    "de": "Änderungen der ViewModel-Eigenschaft erscheinen automatisch im TextBlock. Der TextBlock kann die Quelle nicht ändern."
+  },
+  "More014": {
+    "ru": "Контейнеры компонентов",
+    "en": "Layout containers",
+    "de": "Layoutcontainer"
+  },
+  "More015": {
+    "ru": "Лабораторная работа 2 — WPF / MVVM",
+    "en": "Laboratory work 2 — WPF / MVVM",
+    "de": "Laborübung 2 — WPF / MVVM"
+  },
+  "More016": {
+    "ru": "На вкладке показаны режимы OneWay, TwoWay, OneWayToSource, OneTime, а также способы обновления источника Default, PropertyChanged, LostFocus и Explicit.",
+    "en": "This tab demonstrates OneWay, TwoWay, OneWayToSource, and OneTime binding modes, as well as the Default, PropertyChanged, LostFocus, and Explicit update triggers.",
+    "de": "Diese Registerkarte zeigt die Bindungsmodi OneWay, TwoWay, OneWayToSource und OneTime sowie die Aktualisierungsauslöser Default, PropertyChanged, LostFocus und Explicit."
+  },
+  "More017": {
+    "ru": "Основной",
+    "en": "Primary",
+    "de": "Primär"
+  },
+  "More018": {
+    "ru": "Параметры темы, языка, шрифта и размера связаны с моделью представления через Binding. Выбор темы переключает словарь ресурсов, а шрифт и размер применяются к окну.",
+    "en": "Theme, language, font, and size settings are bound to the view model. Changing the theme switches the resource dictionary; font and size are applied to the window.",
+    "de": "Design-, Sprach-, Schriftart- und Größeneinstellungen sind an das ViewModel gebunden. Ein Designwechsel tauscht das Ressourcenverzeichnis aus; Schriftart und Größe werden auf das Fenster angewendet."
+  },
+  "More019": {
+    "ru": "Первый TextBlock остаётся со старым значением; привязка OneTime не обновляет цель после изменения источника.",
+    "en": "The first TextBlock keeps its old value; OneTime binding does not update the target after the source changes.",
+    "de": "Der erste TextBlock behält seinen alten Wert; OneTime aktualisiert das Ziel nach einer Quellenänderung nicht."
+  },
+  "More020": {
+    "ru": "Светлая тема",
+    "en": "Light theme",
+    "de": "Helles Design"
+  },
+  "More021": {
+    "ru": "Сценарий: выберите строку в таблице 1 → «Копировать →» → «Вставить» в таблицу 2. Для обратного направления выберите строку таблицы 2 → «Копировать ←» → «Вставить в таблицу 1».",
+    "en": "Workflow: select a row in table 1 → “Copy →” → “Paste” into table 2. To reverse, select a row in table 2 → “Copy ←” → “Paste into table 1”.",
+    "de": "Ablauf: Wählen Sie eine Zeile in Tabelle 1 → „Kopieren →“ → „Einfügen“ in Tabelle 2. Für die Gegenrichtung wählen Sie eine Zeile in Tabelle 2 → „Kopieren ←“ → „In Tabelle 1 einfügen“."
+  },
+  "More022": {
+    "ru": "Текст из поля отправляется в свойство ViewModel. Источник не задаёт начальное содержимое поля.",
+    "en": "Text from the field is sent to the ViewModel property. The source does not set the field’s initial content.",
+    "de": "Der Feldtext wird an die ViewModel-Eigenschaft gesendet. Die Quelle legt den Anfangsinhalt des Feldes nicht fest."
+  },
+  "More023": {
+    "ru": "Тёмная тема",
+    "en": "Dark theme",
+    "de": "Dunkles Design"
+  },
+  "More024": {
+    "ru": "Удалить выбранную запись",
+    "en": "Delete selected item",
+    "de": "Ausgewählten Eintrag löschen"
+  },
+  "More025": {
+    "ru": "Grid 1",
+    "en": "Grid 1",
+    "de": "Grid 1"
+  },
+  "More026": {
+    "ru": "Grid 2",
+    "en": "Grid 2",
+    "de": "Grid 2"
+  },
+  "More027": {
+    "ru": "Grid 3",
+    "en": "Grid 3",
+    "de": "Grid 3"
+  },
+  "More028": {
+    "ru": "Grid RowSpan / ColumnSpan",
+    "en": "Grid RowSpan / ColumnSpan",
+    "de": "Grid RowSpan / ColumnSpan"
+  },
+  "More029": {
+    "ru": "Horizontal 1",
+    "en": "Horizontal 1",
+    "de": "Horizontal 1"
+  },
+  "More030": {
+    "ru": "Horizontal 2",
+    "en": "Horizontal 2",
+    "de": "Horizontal 2"
+  },
+  "More031": {
+    "ru": "Horizontal 3",
+    "en": "Horizontal 3",
+    "de": "Horizontal 3"
+  },
+  "More032": {
+    "ru": "Left",
+    "en": "Left",
+    "de": "Links"
+  },
+  "More033": {
+    "ru": "Mode=OneTime — однократное получение значения",
+    "en": "Mode=OneTime — read the value once",
+    "de": "Mode=OneTime — Wert einmal übernehmen"
+  },
+  "More034": {
+    "ru": "Mode=OneWay — источник → интерфейс",
+    "en": "Mode=OneWay — source → interface",
+    "de": "Mode=OneWay — Quelle → Benutzeroberfläche"
+  },
+  "More035": {
+    "ru": "Mode=OneWayToSource — интерфейс → источник",
+    "en": "Mode=OneWayToSource — interface → source",
+    "de": "Mode=OneWayToSource — Benutzeroberfläche → Quelle"
+  },
+  "More036": {
+    "ru": "Mode=TwoWay — двусторонняя связь",
+    "en": "Mode=TwoWay — two-way binding",
+    "de": "Mode=TwoWay — bidirektionale Bindung"
+  },
+  "More037": {
+    "ru": "Right",
+    "en": "Right",
+    "de": "Rechts"
+  },
+  "More038": {
+    "ru": "Top",
+    "en": "Top",
+    "de": "Oben"
+  },
+  "More039": {
+    "ru": "UpdateSourceTrigger — когда передавать изменения в источник",
+    "en": "UpdateSourceTrigger — when to send changes to the source",
+    "de": "UpdateSourceTrigger — Änderungen an die Quelle übermitteln"
+  },
+  "More040": {
+    "ru": "Wrap 1",
+    "en": "Wrap 1",
+    "de": "Umbruch 1"
+  },
+  "More041": {
+    "ru": "Wrap 2",
+    "en": "Wrap 2",
+    "de": "Umbruch 2"
+  },
+  "More042": {
+    "ru": "Wrap 3",
+    "en": "Wrap 3",
+    "de": "Umbruch 3"
+  },
+  "More043": {
+    "ru": "Wrap 4",
+    "en": "Wrap 4",
+    "de": "Umbruch 4"
+  },
+  "Items.Second": {
+    "en": "Second",
+    "de": "Zweiter",
+    "ru": "Второй"
+  },
+  "Status.PasteSource": {
+    "en": "Item “{0}” pasted into table 1.",
+    "de": "Eintrag „{0}“ in Tabelle 1 eingefügt.",
+    "ru": "Запись «{0}» вставлена в таблицу 1."
+  },
+  "Status.ManualUpdate": {
+    "en": "Source updated manually: UpdateSource() in Explicit mode.",
+    "de": "Quelle manuell aktualisiert: UpdateSource() im Explicit-Modus.",
+    "ru": "Источник обновлён вручную: UpdateSource() для режима Explicit."
+  },
+  "Items.One": {
+    "en": "Item 1",
+    "de": "Element 1",
+    "ru": "Элемент 1"
+  },
+  "Items.Third": {
+    "en": "Third",
+    "de": "Dritter",
+    "ru": "Третий"
+  },
+  "Status.Reset": {
+    "en": "Binding examples reset. OneTime updates only when the binding is created.",
+    "de": "Bindungsbeispiele zurückgesetzt. OneTime wird nur beim Erstellen der Bindung aktualisiert.",
+    "ru": "Примеры привязки сброшены. OneTime обновляется только при создании привязки."
+  },
+  "Items.Two": {
+    "en": "Item 2",
+    "de": "Element 2",
+    "ru": "Элемент 2"
+  },
+  "Status.DestinationAdded": {
+    "en": "Row added to table 2.",
+    "de": "Zeile zu Tabelle 2 hinzugefügt.",
+    "ru": "Добавлена строка в таблицу 2."
+  },
+  "Status.SourceDeleted": {
+    "en": "Selected row deleted from table 1.",
+    "de": "Ausgewählte Zeile aus Tabelle 1 gelöscht.",
+    "ru": "Выбранная строка удалена из таблицы 1."
+  },
+  "Items.First": {
+    "en": "First",
+    "de": "Erster",
+    "ru": "Первый"
+  },
+  "Status.CopyDestination": {
+    "en": "Copied from table 2: “{0}”.",
+    "de": "Aus Tabelle 2 kopiert: „{0}“. ",
+    "ru": "Скопировано из таблицы 2: «{0}»."
+  },
+  "Status.ClipboardEmpty": {
+    "en": "Clipboard is empty.",
+    "de": "Zwischenablage ist leer.",
+    "ru": "Буфер обмена пуст."
+  },
+  "Items.Three": {
+    "en": "Item 3",
+    "de": "Element 3",
+    "ru": "Элемент 3"
+  },
+  "Status.CopySource": {
+    "en": "Copied from table 1: “{0}”.",
+    "de": "Aus Tabelle 1 kopiert: „{0}“. ",
+    "ru": "Скопировано из таблицы 1: «{0}»."
+  },
+  "Status.DestinationDeleted": {
+    "en": "Selected row deleted from table 2.",
+    "de": "Ausgewählte Zeile aus Tabelle 2 gelöscht.",
+    "ru": "Выбранная строка удалена из таблицы 2."
+  },
+  "Status.SourceAdded": {
+    "en": "Row added to table 1.",
+    "de": "Zeile zu Tabelle 1 hinzugefügt.",
+    "ru": "Добавлена строка в таблицу 1."
+  },
+  "Rich.Accent": {
+    "en": "Accent line.",
+    "de": "Akzentzeile.",
+    "ru": "Акцентная строка."
+  },
+  "Rich.Formatted": {
+    "en": "Formatted text",
+    "de": "Formatierter Text",
+    "ru": "Форматированный текст"
+  },
+  "Status.PasteDestination": {
+    "en": "Item “{0}” pasted into table 2.",
+    "de": "Eintrag „{0}“ in Tabelle 2 eingefügt.",
+    "ru": "Запись «{0}» вставлена в таблицу 2."
+  },
+  "Status.Ready": {
+    "en": "Ready. Table data can be edited.",
+    "de": "Bereit. Tabellendaten können bearbeitet werden.",
+    "ru": "Готово. Данные можно редактировать в таблицах."
+  },
+  "Demo.LostFocus": {
+    "ru": "Источник обновится после ухода фокуса",
+    "en": "The source updates when the field loses focus",
+    "de": "Die Quelle wird beim Verlust des Fokus aktualisiert"
+  },
+  "Palette.Accent": {
+    "ru": "Акцентный",
+    "en": "Accent",
+    "de": "Akzent"
+  },
+  "Palette.AccentBlue": {
+    "ru": "#2563EB — синий (светлая тема)",
+    "en": "#2563EB — blue (light theme)",
+    "de": "#2563EB — Blau (helles Design)"
+  },
+  "Demo.Default": {
+    "ru": "Для TextBox значение по умолчанию обновляется при потере фокуса",
+    "en": "TextBox updates its value on focus loss by default",
+    "de": "TextBox aktualisiert den Wert standardmäßig beim Fokusverlust"
+  },
+  "Theme.Dark": {
+    "ru": "Тёмная",
+    "en": "Dark",
+    "de": "Dunkel"
+  },
+  "Demo.Explicit": {
+    "ru": "Нажмите в поле и измените меня, затем подтвердите",
+    "en": "Edit this field, then confirm the change",
+    "de": "Ändern Sie den Feldinhalt und bestätigen Sie anschließend"
+  },
+  "Table.AddedByUser": {
+    "ru": "Добавлено пользователем",
+    "en": "Added by user",
+    "de": "Vom Benutzer hinzugefügt"
+  },
+  "Table.Unspecified": {
+    "ru": "Не указано",
+    "en": "Unspecified",
+    "de": "Nicht angegeben"
+  },
+  "Palette.SuccessGreen": {
+    "ru": "#16A34A — зелёный (светлая тема)",
+    "en": "#16A34A — green (light theme)",
+    "de": "#16A34A — Grün (helles Design)"
+  },
+  "Demo.SourceChanged": {
+    "ru": "Значение источника изменено: {0}",
+    "en": "Source value changed: {0}",
+    "de": "Quellenwert geändert: {0}"
+  },
+  "Demo.PropertyChanged": {
+    "ru": "Изменяйте текст — источник обновляется сразу",
+    "en": "Edit the text — the source updates immediately",
+    "de": "Ändern Sie den Text — die Quelle wird sofort aktualisiert"
+  },
+  "Demo.OneTime": {
+    "ru": "Исходное значение OneTime",
+    "en": "Initial OneTime value",
+    "de": "Anfangswert für OneTime"
+  },
+  "Demo.TwoWay": {
+    "ru": "Измените этот текст — значение обновится в модели",
+    "en": "Edit this text — the model value will update",
+    "de": "Ändern Sie diesen Text — der Modellwert wird aktualisiert"
+  },
+  "Palette.BackgroundLight": {
+    "ru": "#F4F7FB — фон (светлая тема)",
+    "en": "#F4F7FB — background (light theme)",
+    "de": "#F4F7FB — Hintergrund (helles Design)"
+  },
+  "Demo.OneWay": {
+    "ru": "Исходная строка для режима OneWay",
+    "en": "Source string for OneWay mode",
+    "de": "Quelltext für den OneWay-Modus"
+  },
+  "Theme.Light": {
+    "ru": "Светлая",
+    "en": "Light",
+    "de": "Hell"
+  },
+  "Table.NewItem": {
+    "ru": "Новая запись",
+    "en": "New item",
+    "de": "Neuer Eintrag"
+  },
+  "Table.Draft": {
+    "ru": "Черновик",
+    "en": "Draft",
+    "de": "Entwurf"
+  },
+  "Palette.InfoCyan": {
+    "ru": "#0891B2 — бирюзовый (светлая тема)",
+    "en": "#0891B2 — cyan (light theme)",
+    "de": "#0891B2 — Türkis (helles Design)"
+  },
+  "Palette.ErrorRed": {
+    "ru": "#DC2626 — красный (светлая тема)",
+    "en": "#DC2626 — red (light theme)",
+    "de": "#DC2626 — Rot (helles Design)"
+  },
+  "Status.Theme": {
+    "ru": "Выбрана тема: {0}",
+    "en": "Selected theme: {0}",
+    "de": "Ausgewähltes Design: {0}"
+  },
+  "Theme.HighContrast": {
+    "ru": "Высокий контраст",
+    "en": "High contrast",
+    "de": "Hoher Kontrast"
+  },
+  "Demo.OneTimeChanged": {
+    "ru": "Новое значение источника: {0}",
+    "en": "New source value: {0}",
+    "de": "Neuer Quellenwert: {0}"
+  }
+}

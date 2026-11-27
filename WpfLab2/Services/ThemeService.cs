@@ -12,8 +12,8 @@ public sealed class ThemeService
     {
         string fileName = themeName switch
         {
-            "Тёмная" => "DarkTheme.xaml",
-            "Высокий контраст" => "HighContrastTheme.xaml",
+            "Тёмная" or "Dark" or "Dunkel" => "DarkTheme.xaml",
+            "Высокий контраст" or "High contrast" or "Hoher Kontrast" => "HighContrastTheme.xaml",
             _ => "LightTheme.xaml"
         };
 

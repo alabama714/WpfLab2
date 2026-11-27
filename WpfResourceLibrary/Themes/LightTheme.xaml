@@ -3,6 +3,8 @@
     <SolidColorBrush x:Key="MainBrush" Color="#F4F7FB"/>
     <SolidColorBrush x:Key="CardBrush" Color="#FFFFFF"/>
     <SolidColorBrush x:Key="TextBrush" Color="#172033"/>
+    <SolidColorBrush x:Key="ButtonTextBrush" Color="#FFFFFF"/>
+    <SolidColorBrush x:Key="DisabledControlBrush" Color="#E2E8F0"/>
     <SolidColorBrush x:Key="BorderBrushLab" Color="#D7DEE8"/>
     <SolidColorBrush x:Key="AccentBrush" Color="#2563EB"/>
     <SolidColorBrush x:Key="SuccessBrush" Color="#16A34A"/>
